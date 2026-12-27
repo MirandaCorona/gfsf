@@ -165,11 +165,23 @@ body {
 
 .product-price {
   margin: 30px 0 0;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.original-price {
+  color: var(--muted);
+  font-size: 1.25rem;
+  text-decoration: line-through;
+}
+
+.sale-price {
+  color: var(--text);
   font-size: 2.2rem;
   font-weight: 800;
   letter-spacing: -0.02em;
 }
-
 
 .note {
   margin: 18px 0 0;
